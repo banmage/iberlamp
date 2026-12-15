@@ -1,0 +1,650 @@
+{
+  "Inicio": {
+    "en": "Home",
+    "zh": "首页"
+  },
+  "Nosotros": {
+    "en": "About us",
+    "zh": "关于我们"
+  },
+  "Sobre nosotros": {
+    "en": "About us",
+    "zh": "关于我们"
+  },
+  "Productos": {
+    "en": "Products",
+    "zh": "产品"
+  },
+  "Proyectos": {
+    "en": "Projects",
+    "zh": "项目"
+  },
+  "Blog": {
+    "en": "Blog",
+    "zh": "博客"
+  },
+  "Contacto": {
+    "en": "Contact",
+    "zh": "联系"
+  },
+  "Catálogo": {
+    "en": "Catalogue",
+    "zh": "产品目录"
+  },
+  "Catálogo 2026": {
+    "en": "Catalogue 2026",
+    "zh": "2026 产品目录"
+  },
+  "B2B": {
+    "en": "B2B",
+    "zh": "B2B"
+  },
+  "ES": {
+    "en": "ES",
+    "zh": "ES"
+  },
+  "EN": {
+    "en": "EN",
+    "zh": "EN"
+  },
+  "Idioma": {
+    "en": "Language",
+    "zh": "语言"
+  },
+  "Navegación principal": {
+    "en": "Main navigation",
+    "zh": "主导航"
+  },
+  "Migas de pan": {
+    "en": "Breadcrumbs",
+    "zh": "面包屑导航"
+  },
+  "Buscar": {
+    "en": "Search",
+    "zh": "搜索"
+  },
+  "Buscar en Iberlamp": {
+    "en": "Search Iberlamp",
+    "zh": "在 Iberlamp 中搜索"
+  },
+  "¿Qué estás buscando?": {
+    "en": "What are you looking for?",
+    "zh": "您在寻找什么？"
+  },
+  "Cerrar búsqueda": {
+    "en": "Close search",
+    "zh": "关闭搜索"
+  },
+  "Abrir menú": {
+    "en": "Open menu",
+    "zh": "打开菜单"
+  },
+  "Cerrar menú": {
+    "en": "Close menu",
+    "zh": "关闭菜单"
+  },
+  "Cerrar": {
+    "en": "Close",
+    "zh": "关闭"
+  },
+  "Volver arriba": {
+    "en": "Back to top",
+    "zh": "返回顶部"
+  },
+  "Productos anteriores": {
+    "en": "Previous products",
+    "zh": "上一组产品"
+  },
+  "Productos siguientes": {
+    "en": "Next products",
+    "zh": "下一组产品"
+  },
+  "Seleccionar diapositiva": {
+    "en": "Select slide",
+    "zh": "选择幻灯片"
+  },
+  "Diapositiva 1": {
+    "en": "Slide 1",
+    "zh": "幻灯片 1"
+  },
+  "Diapositiva 2": {
+    "en": "Slide 2",
+    "zh": "幻灯片 2"
+  },
+  "Diapositiva 3": {
+    "en": "Slide 3",
+    "zh": "幻灯片 3"
+  },
+  "Diapositiva 4": {
+    "en": "Slide 4",
+    "zh": "幻灯片 4"
+  },
+  "Diapositiva 5": {
+    "en": "Slide 5",
+    "zh": "幻灯片 5"
+  },
+  "Anterior": {
+    "en": "Previous",
+    "zh": "上一张"
+  },
+  "Siguiente": {
+    "en": "Next",
+    "zh": "下一张"
+  },
+  "Vista rápida de producto": {
+    "en": "Quick product view",
+    "zh": "产品快速查看"
+  },
+  "Producto Iberlamp": {
+    "en": "Iberlamp product",
+    "zh": "Iberlamp 产品"
+  },
+  "Vista rápida": {
+    "en": "Quick view",
+    "zh": "快速查看"
+  },
+  "Ver más": {
+    "en": "View more",
+    "zh": "查看更多"
+  },
+  "Solicitar información": {
+    "en": "Request information",
+    "zh": "咨询信息"
+  },
+  "Solicitar catálogo": {
+    "en": "Request catalogue",
+    "zh": "索取目录"
+  },
+  "Sobre Iberlamp": {
+    "en": "About Iberlamp",
+    "zh": "关于 Iberlamp"
+  },
+  "Ver todos los productos": {
+    "en": "View all products",
+    "zh": "查看全部产品"
+  },
+  "Ver todos los proyectos": {
+    "en": "View all projects",
+    "zh": "查看全部项目"
+  },
+  "Visitar el blog": {
+    "en": "Visit the blog",
+    "zh": "浏览博客"
+  },
+  "Leer artículo": {
+    "en": "Read article",
+    "zh": "阅读文章"
+  },
+  "Explorar": {
+    "en": "Explore",
+    "zh": "探索"
+  },
+  "Descubrir la colección": {
+    "en": "Discover the collection",
+    "zh": "探索系列"
+  },
+  "Ver productos": {
+    "en": "View products",
+    "zh": "查看产品"
+  },
+  "Visítanos": {
+    "en": "Visit us",
+    "zh": "到访我们"
+  },
+  "Nuestro compromiso": {
+    "en": "Our commitment",
+    "zh": "我们的承诺"
+  },
+  "Fabricado en España": {
+    "en": "Made in Spain",
+    "zh": "西班牙制造"
+  },
+  "con mirada universal": {
+    "en": "with a global outlook",
+    "zh": "兼具国际视野"
+  },
+  "años de experiencia": {
+    "en": "years of experience",
+    "zh": "年经验"
+  },
+  "Origen": {
+    "en": "Origin",
+    "zh": "起源"
+  },
+  "Referencias": {
+    "en": "References",
+    "zh": "产品型号"
+  },
+  "Países": {
+    "en": "Countries",
+    "zh": "国家"
+  },
+  "Años de experiencia": {
+    "en": "Years of experience",
+    "zh": "从业年限"
+  },
+  "Referencias en catálogo": {
+    "en": "Catalogue references",
+    "zh": "目录产品型号"
+  },
+  "Países donde iluminamos": {
+    "en": "Countries we light",
+    "zh": "服务国家"
+  },
+  "Diseño y fabricación española": {
+    "en": "Spanish design and manufacturing",
+    "zh": "西班牙设计与制造"
+  },
+  "Fabricación": {
+    "en": "Manufacturing",
+    "zh": "制造"
+  },
+  "Potencia": {
+    "en": "Power",
+    "zh": "功率"
+  },
+  "Protección": {
+    "en": "Protection",
+    "zh": "防护等级"
+  },
+  "Temperatura": {
+    "en": "Temperature",
+    "zh": "色温"
+  },
+  "Dirección": {
+    "en": "Address",
+    "zh": "地址"
+  },
+  "Teléfono": {
+    "en": "Phone",
+    "zh": "电话"
+  },
+  "Email": {
+    "en": "Email",
+    "zh": "邮箱"
+  },
+  "Horario": {
+    "en": "Opening hours",
+    "zh": "营业时间"
+  },
+  "Nombre y apellidos": {
+    "en": "Full name",
+    "zh": "姓名"
+  },
+  "Asunto": {
+    "en": "Subject",
+    "zh": "主题"
+  },
+  "Mensaje": {
+    "en": "Message",
+    "zh": "留言"
+  },
+  "Tu nombre": {
+    "en": "Your name",
+    "zh": "您的姓名"
+  },
+  "Tu email": {
+    "en": "Your email",
+    "zh": "您的邮箱"
+  },
+  "Cuéntanos sobre tu proyecto": {
+    "en": "Tell us about your project",
+    "zh": "请介绍您的项目"
+  },
+  "He leído y acepto la": {
+    "en": "I have read and accept the",
+    "zh": "我已阅读并接受"
+  },
+  "política de privacidad": {
+    "en": "privacy policy",
+    "zh": "隐私政策"
+  },
+  "de Iberlamp.": {
+    "en": "of Iberlamp.",
+    "zh": "（Iberlamp）。"
+  },
+  "Enviar mensaje": {
+    "en": "Send message",
+    "zh": "发送消息"
+  },
+  "Enviado": {
+    "en": "Sent",
+    "zh": "已发送"
+  },
+  "Enviar": {
+    "en": "Send",
+    "zh": "发送"
+  },
+  "Responderemos en menos de 48 h laborables.": {
+    "en": "We will reply within 48 working hours.",
+    "zh": "我们将在 48 个工作小时内回复。"
+  },
+  "Gracias. Hemos recibido tu mensaje y te responderemos muy pronto.": {
+    "en": "Thank you. We have received your message and will reply soon.",
+    "zh": "感谢您。我们已收到您的留言，会尽快回复。"
+  },
+  "Gracias por suscribirte.": {
+    "en": "Thank you for subscribing.",
+    "zh": "感谢订阅。"
+  },
+  "Quiero información": {
+    "en": "I would like information",
+    "zh": "我想了解信息"
+  },
+  "Proyecto profesional / B2B": {
+    "en": "Professional project / B2B",
+    "zh": "专业项目 / B2B"
+  },
+  "Servicio postventa": {
+    "en": "After-sales service",
+    "zh": "售后服务"
+  },
+  "Al suscribirte aceptas nuestra política de privacidad. Puedes darte de baja cuando quieras.": {
+    "en": "By subscribing you accept our privacy policy. You can unsubscribe at any time.",
+    "zh": "订阅即表示您接受我们的隐私政策，您可以随时取消订阅。"
+  },
+  "Novedades, inspiración y lanzamientos directamente en tu correo.": {
+    "en": "News, inspiration and launches straight to your inbox.",
+    "zh": "最新动态、灵感与新品资讯，直接发送到您的邮箱。"
+  },
+  "Suscribirme": {
+    "en": "Subscribe",
+    "zh": "订阅"
+  },
+  "Compañía": {
+    "en": "Company",
+    "zh": "公司"
+  },
+  "Newsletter": {
+    "en": "Newsletter",
+    "zh": "订阅通讯"
+  },
+  "Iluminamos el futuro": {
+    "en": "We light the future",
+    "zh": "我们照亮未来"
+  },
+  "Luminarias de exterior diseñadas y fabricadas en España desde 1975. Tradición, innovación y una manera propia de entender la luz.": {
+    "en": "Outdoor luminaires designed and made in Spain since 1975. Tradition, innovation and a distinctive way of understanding light.",
+    "zh": "自 1975 年起在西班牙设计与制造的户外灯具。传统、创新，以及我们对光的独特理解。"
+  },
+  "Iberlamp · Yuniko Light S.L. Todos los derechos reservados.": {
+    "en": "Iberlamp · Yuniko Light S.L. All rights reserved.",
+    "zh": "Iberlamp · Yuniko Light S.L. 保留所有权利。"
+  },
+  "Aviso legal": {
+    "en": "Legal notice",
+    "zh": "法律声明"
+  },
+  "Privacidad": {
+    "en": "Privacy",
+    "zh": "隐私"
+  },
+  "Cookies": {
+    "en": "Cookies",
+    "zh": "Cookie"
+  },
+  "España": {
+    "en": "Spain",
+    "zh": "西班牙"
+  },
+  "Financiado por la Unión Europea": {
+    "en": "Financed by the European Union",
+    "zh": "欧盟资助"
+  },
+  "Plan de Recuperación, Transformación y Resiliencia": {
+    "en": "Recovery, Transformation and Resilience Plan",
+    "zh": "复苏、转型与韧性计划"
+  },
+  "ICEX España Exportación e Inversiones": {
+    "en": "ICEX Spain Export and Investment",
+    "zh": "ICEX 西班牙出口与投资"
+  },
+  "Colaboradores": {
+    "en": "Collaborators",
+    "zh": "合作伙伴"
+  },
+  "Con el apoyo de": {
+    "en": "With the support of",
+    "zh": "携手"
+  },
+  "instituciones": {
+    "en": "institutions",
+    "zh": "机构"
+  },
+  "Iberlamp en cifras": {
+    "en": "Iberlamp in figures",
+    "zh": "Iberlamp 数据"
+  },
+  "Iberlamp, inicio": {
+    "en": "Iberlamp, home",
+    "zh": "Iberlamp，首页"
+  },
+  "Iberlamp — Iluminación exterior desde 1975": {
+    "en": "Iberlamp — Outdoor lighting since 1975",
+    "zh": "Iberlamp — 户外照明，始于 1975"
+  },
+  "Diseño español, tecnología LED y acabados EPOXI + GRAFENO para iluminar la arquitectura y el paisaje.": {
+    "en": "Spanish design, LED technology and EPOXI + GRAFENO finishes to light architecture and landscape.",
+    "zh": "西班牙设计、LED 技术与 EPOXI + GRAFENO 涂层，为建筑与景观提供照明。"
+  },
+  "Iluminación exterior · Desde 1975": {
+    "en": "Outdoor lighting · Since 1975",
+    "zh": "户外照明 · 始于 1975"
+  },
+  "Tradición · Innovación · Diseño": {
+    "en": "Tradition · Innovation · Design",
+    "zh": "传统 · 创新 · 设计"
+  },
+  "Colección Outdoor · EPOXI + GRAFENO": {
+    "en": "Outdoor Collection · EPOXI + GRAFENO",
+    "zh": "Outdoor 系列 · EPOXI + GRAFENO"
+  },
+  "Sostenibilidad · Eficiencia · Calidad": {
+    "en": "Sustainability · Efficiency · Quality",
+    "zh": "可持续 · 高效 · 品质"
+  },
+  "Nuestro showroom · Alaquàs, Valencia": {
+    "en": "Our showroom · Alaquàs, Valencia",
+    "zh": "我们的展厅 · Alaquàs，瓦伦西亚"
+  },
+  "Desde": {
+    "en": "Since",
+    "zh": "始于"
+  },
+  "Iluminación exterior": {
+    "en": "Outdoor lighting",
+    "zh": "户外照明"
+  },
+  "Tecnología LED": {
+    "en": "LED technology",
+    "zh": "LED 技术"
+  },
+  "EPOXI": {
+    "en": "EPOXI",
+    "zh": "EPOXI"
+  },
+  "GRAFENO": {
+    "en": "GRAFENO",
+    "zh": "GRAFENO"
+  },
+  "Iberlamp": {
+    "en": "Iberlamp",
+    "zh": "Iberlamp"
+  },
+  "Yuniko Light S.L.": {
+    "en": "Yuniko Light S.L.",
+    "zh": "Yuniko Light S.L."
+  },
+  "Apliques de exterior": {
+    "en": "Outdoor wall lights",
+    "zh": "户外壁灯"
+  },
+  "Balizas & jardín": {
+    "en": "Bollards & garden",
+    "zh": "草坪灯与花园"
+  },
+  "Proyectores & paisaje": {
+    "en": "Floodlights & landscape",
+    "zh": "投光灯与景观"
+  },
+  "Fachadas": {
+    "en": "Facades",
+    "zh": "建筑立面"
+  },
+  "Jardines": {
+    "en": "Gardens",
+    "zh": "花园"
+  },
+  "Piscinas": {
+    "en": "Pools",
+    "zh": "泳池"
+  },
+  "Caminos": {
+    "en": "Paths",
+    "zh": "步道"
+  },
+  "Terrazas": {
+    "en": "Terraces",
+    "zh": "露台"
+  },
+  "Porches": {
+    "en": "Porches",
+    "zh": "门廊"
+  },
+  "Muros": {
+    "en": "Walls",
+    "zh": "墙体"
+  },
+  "Detalles": {
+    "en": "Details",
+    "zh": "细节"
+  },
+  "Árboles": {
+    "en": "Trees",
+    "zh": "树木"
+  },
+  "Exterior": {
+    "en": "Outdoor",
+    "zh": "户外"
+  },
+  "Paisaje": {
+    "en": "Landscape",
+    "zh": "景观"
+  },
+  "Arquitectura": {
+    "en": "Architecture",
+    "zh": "建筑"
+  },
+  "Inspiración": {
+    "en": "Inspiration",
+    "zh": "灵感"
+  },
+  "Tecnología": {
+    "en": "Technology",
+    "zh": "技术"
+  },
+  "Guías": {
+    "en": "Guides",
+    "zh": "指南"
+  },
+  "Serie": {
+    "en": "Series",
+    "zh": "系列"
+  },
+  "Serie ": {
+    "en": "Series ",
+    "zh": "系列 "
+  },
+  "Todos": {
+    "en": "All",
+    "zh": "全部"
+  },
+  "Apliques": {
+    "en": "Wall lights",
+    "zh": "壁灯"
+  },
+  "Plafones": {
+    "en": "Ceiling lights",
+    "zh": "吸顶灯"
+  },
+  "Balizas": {
+    "en": "Bollards",
+    "zh": "柱灯"
+  },
+  "Proyectores": {
+    "en": "Floodlights",
+    "zh": "投光灯"
+  },
+  "Empotrables": {
+    "en": "Recessed lights",
+    "zh": "嵌入式灯"
+  },
+  "Farolas": {
+    "en": "Street lights",
+    "zh": "路灯"
+  },
+  "Columnas": {
+    "en": "Posts",
+    "zh": "灯柱"
+  },
+  "80 productos": {
+    "en": "80 products",
+    "zh": "80 款产品"
+  },
+  "Filtrar productos por familia": {
+    "en": "Filter products by family",
+    "zh": "按产品系列筛选"
+  },
+  "Aluminio · PC opal · IP65": {
+    "en": "Aluminium · PC opal · IP65",
+    "zh": "铝 · PC 乳白 · IP65"
+  },
+  "Aluminio · Cristal templado · 3000K": {
+    "en": "Aluminium · Tempered glass · 3000K",
+    "zh": "铝 · 钢化玻璃 · 3000K"
+  },
+  "Aluminio · Cristal templado · 4000K": {
+    "en": "Aluminium · Tempered glass · 4000K",
+    "zh": "铝 · 钢化玻璃 · 4000K"
+  },
+  "Aluminio · Cristal templado · IP65": {
+    "en": "Aluminium · Tempered glass · IP65",
+    "zh": "铝 · 钢化玻璃 · IP65"
+  },
+  "Aluminio · PC opal · 3000K / 4000K": {
+    "en": "Aluminium · PC opal · 3000K / 4000K",
+    "zh": "铝 · PC 乳白 · 3000K / 4000K"
+  },
+  "Aluminio · Vidrio templado · 3000K": {
+    "en": "Aluminium · Tempered glass · 3000K",
+    "zh": "铝 · 钢化玻璃 · 3000K"
+  },
+  "Aluminio inyectado · Cristal templado · IP65": {
+    "en": "Die-cast aluminium · Tempered glass · IP65",
+    "zh": "压铸铝 · 钢化玻璃 · IP65"
+  },
+  "Aluminio inyectado · Difusor PC opal · IP65": {
+    "en": "Die-cast aluminium · PC opal diffuser · IP65",
+    "zh": "压铸铝 · PC 乳白扩散罩 · IP65"
+  },
+  "Aluminio inyectado · Vidrio templado · IP65": {
+    "en": "Die-cast aluminium · Tempered glass · IP65",
+    "zh": "压铸铝 · 钢化玻璃 · IP65"
+  },
+  "CONTACTO": {
+    "en": "CONTACT",
+    "zh": "联系"
+  },
+  "NOSOTROS": {
+    "en": "ABOUT",
+    "zh": "关于"
+  },
+  "PRODUCTOS": {
+    "en": "PRODUCTS",
+    "zh": "产品"
+  },
+  "OUTDOOR": {
+    "en": "OUTDOOR",
+    "zh": "户外"
+  }
+}
